@@ -4,19 +4,11 @@
 	<property name="ireport.zoom" value="1.5"/>
 	<property name="ireport.x" value="0"/>
 	<property name="ireport.y" value="96"/>
-	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w1" value="63"/>
-	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w2" value="926"/>
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w1" value="448"/>
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w2" value="541"/>
 	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="lokal"/>
 	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
-	<property name="com.jaspersoft.studio.unit." value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
-	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit." value="mm"/>
 	<parameter name="namars" class="java.lang.String"/>
 	<parameter name="alamatrs" class="java.lang.String"/>
 	<parameter name="kotars" class="java.lang.String"/>
@@ -51,385 +43,255 @@
 	<field name="keperluan" class="java.lang.String"/>
 	<field name="butawarna" class="java.lang.String"/>
 	<field name="tanggalsurat" class="java.lang.String"/>
+	<field name="no_surat" class="java.lang.String"/>
+	<field name="no_ijn_praktek" class="java.lang.String"/>
 	<background>
 		<band splitType="Stretch"/>
 	</background>
 	<detail>
-		<band height="762" splitType="Stretch">
+		<band height="708" splitType="Stretch">
 			<image scaleImage="FillFrame" onErrorType="Blank">
-				<reportElement x="3" y="0" width="57" height="51" uuid="bb92be62-e826-4689-a6bc-b3eef4b548a3"/>
+				<reportElement x="3" y="0" width="57" height="57" uuid="bb92be62-e826-4689-a6bc-b3eef4b548a3"/>
 				<imageExpression><![CDATA[$P{logo}]]></imageExpression>
 			</image>
-			<textField>
-				<reportElement x="60" y="0" width="452" height="17" uuid="016440dc-612e-42ff-b8d9-e4c3df9a3a0e"/>
-				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$P{namars}]]></textFieldExpression>
-			</textField>
-			<textField>
-				<reportElement x="60" y="14" width="452" height="14" uuid="4137e55d-c32d-4348-8ec0-1b55c8b0e3d1"/>
-				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$P{alamatrs}+", "+$P{kotars}+", "+$P{propinsirs}]]></textFieldExpression>
-			</textField>
-			<textField>
-				<reportElement x="60" y="25" width="452" height="14" uuid="7db59fa4-fdc7-4549-83ed-25533f4d35fa"/>
-				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$P{kontakrs}]]></textFieldExpression>
-			</textField>
-			<textField>
-				<reportElement x="60" y="36" width="452" height="15" uuid="4015a2c5-4573-49a9-89ef-38d41be778df"/>
-				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA["e-mail: "+$P{emailrs}]]></textFieldExpression>
-			</textField>
-			<line direction="BottomUp">
-				<reportElement mode="Opaque" x="2" y="53" width="510" height="1" uuid="47c0365b-84bc-4c09-9f36-cbada6d80ebc"/>
-				<graphicElement>
-					<pen lineWidth="1.25"/>
-				</graphicElement>
-			</line>
 			<staticText>
-				<reportElement x="2" y="58" width="510" height="21" uuid="0eac3d93-afe1-40fb-a4b2-743ba65a60d8"/>
+				<reportElement x="2" y="70" width="510" height="15" uuid="0eac3d93-afe1-40fb-a4b2-743ba65a60d8"/>
 				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="12" isBold="true" isUnderline="true"/>
+					<font fontName="Bookman Old Style" size="12" isBold="true" isUnderline="true"/>
 					<paragraph lineSpacing="Single"/>
 				</textElement>
 				<text><![CDATA[SURAT KETERANGAN SEHAT]]></text>
 			</staticText>
 			<textField>
-				<reportElement x="5" y="81" width="507" height="30" uuid="967da06a-c0f1-4521-8997-17a74dbd5794"/>
+				<reportElement x="4" y="108" width="507" height="55" uuid="967da06a-c0f1-4521-8997-17a74dbd5794">
+					<property name="com.jaspersoft.studio.unit.height" value="mm"/>
+				</reportElement>
 				<textElement textAlignment="Justified">
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="1_1_2"/>
 				</textElement>
-				<textFieldExpression><![CDATA["Yang bertandatangan di bawah ini, "+$F{nm_dokter}+" dengan mengingat sumpah waktu menerima jabatan bahwa :"]]></textFieldExpression>
+				<textFieldExpression><![CDATA["Yang bertanda tangan di bawah ini, "+$F{nm_dokter}+", dokter pada Klinik Mutiara Medika, dengan mengingat sumpah waktu menerima jabatan, menerangkan bahwa :"]]></textFieldExpression>
 			</textField>
 			<staticText>
-				<reportElement x="5" y="108" width="83" height="23" uuid="c53cffa9-5d27-4244-8efa-9253b9747ca1"/>
+				<reportElement x="30" y="169" width="100" height="84" uuid="c53cffa9-5d27-4244-8efa-9253b9747ca1"/>
 				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="1_1_2"/>
 				</textElement>
-				<text><![CDATA[Nama]]></text>
+				<text><![CDATA[Nama		    :
+Umur		    :
+Jenis Kelamin   :
+Alamat	    :]]></text>
 			</staticText>
 			<staticText>
-				<reportElement x="88" y="111" width="7" height="6" uuid="abf64986-1189-447d-978c-19d49fa5288e"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<textField>
-				<reportElement x="96" y="109" width="416" height="18" uuid="cebf4b8f-58c6-4731-8241-4ab08df25de1"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{nm_pasien}]]></textFieldExpression>
-			</textField>
-			<staticText>
-				<reportElement x="5" y="150" width="83" height="22" uuid="f7e0b54b-93e1-4d3d-b7aa-1d3cbc812f7c"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Alamat]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="88" y="140" width="7" height="12" uuid="95bb336e-d0b2-4a47-a8f6-a42ae73672d5"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<textField>
-				<reportElement x="96" y="152" width="416" height="34" uuid="89b6abac-6362-4f30-9d81-10e8999c9179"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{alamat}]]></textFieldExpression>
-			</textField>
-			<staticText>
-				<reportElement x="4" y="220" width="508" height="30" uuid="c76403ab-1541-43d3-8a0c-f66154a87b99"/>
+				<reportElement x="4" y="393" width="507" height="36" uuid="c76403ab-1541-43d3-8a0c-f66154a87b99"/>
 				<textElement textAlignment="Justified">
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
+					<font fontName="Bookman Old Style" size="12"/>
+					<paragraph lineSpacing="1_1_2"/>
 				</textElement>
-				<text><![CDATA[Pada hari ini telah kami periksa dengan teliti kesehatannya dan berpendapat bahwa kesehatan saudara tersebut pada waktu diperiksa :]]></text>
+				<text><![CDATA[Pada hari ini telah kami periksa dengan teliti kesehatannya dan berpendapat bahwa yang bersangkutan pada saat diperiksa dinyatakan dalam kondisi:]]></text>
 			</staticText>
 			<staticText>
-				<reportElement x="4" y="270" width="508" height="31" uuid="a5fd0c1e-41ea-4490-9ad5-ef6071e2a6af"/>
+				<reportElement x="3" y="510" width="508" height="34" uuid="a5fd0c1e-41ea-4490-9ad5-ef6071e2a6af"/>
 				<textElement textAlignment="Justified">
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="1_1_2"/>
 				</textElement>
-				<text><![CDATA[Demikian surat keterangan ini dibuat dengan sebenar-benarnya untuk dapat digunakan sesuai keperluan.]]></text>
+				<text><![CDATA[Demikian surat keterangan ini dibuat dengan sebenar-benarnya untuk dapat dipergunakan sebagaimana mestinya.]]></text>
 			</staticText>
 			<textField pattern="" isBlankWhenNull="true">
-				<reportElement x="319" y="378" width="193" height="23" uuid="2727512b-bb2d-42f4-bed3-645fce487a0f"/>
+				<reportElement x="310" y="571" width="205" height="23" uuid="2727512b-bb2d-42f4-bed3-645fce487a0f"/>
 				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="12" isBold="false"/>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
 					<paragraph lineSpacing="Single"/>
 				</textElement>
-				<textFieldExpression><![CDATA[$P{kotars}+", "+$F{tanggalsurat}]]></textFieldExpression>
-			</textField>
-			<staticText>
-				<reportElement x="6" y="122" width="83" height="23" uuid="e7a763f5-1de3-41fe-974c-0107cc3ebaa3"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Umur]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="88" y="125" width="7" height="12" uuid="70431317-57a7-4c0f-bdbe-e745622ae40b"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="5" y="137" width="83" height="16" uuid="ad396c2b-2cce-4c42-88ef-4f2b946a9864"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Jenis Kelamin]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="5" y="186" width="83" height="22" uuid="891f5529-77ee-4503-9f21-85a9b2bb4892"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Berat badan]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="197" y="188" width="74" height="22" uuid="01355c9c-b073-4d71-860d-bb17792d964e"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Tinggi badan]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="5" y="201" width="83" height="22" uuid="3ebe8644-fbf5-48cd-a292-1e1290604b5c"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Tekanan darah]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="198" y="203" width="73" height="22" uuid="14d61935-2316-4da5-844d-ce32520d1492"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Buta warna]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="88" y="153" width="9" height="12" uuid="09e16230-dc2e-49c7-a104-928ec4f4d555"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="87" y="189" width="7" height="12" uuid="e16ca2ee-2b8c-4f1d-aa1b-298e792fe6f0"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="87" y="203" width="7" height="12" uuid="be9730da-92ae-4522-8f19-5d86315c343e"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="270" y="190" width="7" height="12" uuid="2ff6744d-247e-41bc-b199-4646d193fadd"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="270" y="205" width="7" height="12" uuid="310f457d-0e9b-4ff3-9ae3-be7d7a246017"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="88" y="113" width="7" height="12" uuid="ffe9ebcf-3ec4-484d-9dc5-8e1011f09924"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="121" y="187" width="21" height="22" uuid="94267a46-04ac-40d6-8030-08401ade4dba"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[kg]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="152" y="202" width="45" height="22" uuid="13735a14-061b-4e96-bdc3-c9d09878e66f"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[mmHg]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="302" y="188" width="48" height="22" uuid="f106c2c1-0f66-4476-ba48-1e10d1de6f9a"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[cm]]></text>
-			</staticText>
-			<textField>
-				<reportElement x="96" y="123" width="150" height="24" uuid="7cd86ca9-4e7b-403a-8f68-f8700c9a4cb0"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{umur}]]></textFieldExpression>
+				<textFieldExpression><![CDATA["Kalanganyar, " + (
+    $F{tanggalsurat} == null || $F{tanggalsurat}.trim().isEmpty() ? "" :
+    new java.text.SimpleDateFormat("dd MMMM yyyy", new java.util.Locale("id", "ID")).format(
+        new java.text.SimpleDateFormat("dd-MM-yyyy").parse($F{tanggalsurat})
+    )
+)]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="96" y="137" width="416" height="15" uuid="7d41c2b6-e4fa-4f90-8625-cc7cf3538148"/>
+				<reportElement x="131" y="350" width="120" height="20" uuid="ff11e028-0cac-4107-8a2a-370b60bfaf42">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
 				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
 					<paragraph lineSpacing="Single"/>
 				</textElement>
-				<textFieldExpression><![CDATA[$F{jk}.equals("L")? "Laki-Laki":"Perempuan"]]></textFieldExpression>
+				<textFieldExpression><![CDATA[$F{tensi}+" mmHg"]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="96" y="187" width="24" height="20" uuid="78c7a862-c235-40e5-8e4f-32e49bac022c"/>
+				<reportElement x="131" y="370" width="100" height="20" uuid="ca0afdeb-a76a-45d6-a170-12a90d66b825">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
 				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{berat}]]></textFieldExpression>
-			</textField>
-			<textField>
-				<reportElement x="96" y="202" width="56" height="24" uuid="ff11e028-0cac-4107-8a2a-370b60bfaf42"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{tensi}]]></textFieldExpression>
-			</textField>
-			<textField>
-				<reportElement x="276" y="189" width="24" height="24" uuid="49755088-1fda-4fb1-9a41-2ac3a4f46c33"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{tinggi}]]></textFieldExpression>
-			</textField>
-			<staticText>
-				<reportElement x="4" y="316" width="63" height="22" uuid="84c7f4ec-83d4-4336-a0e2-9e5760618a6b"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Keperluan :]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="411" y="190" width="7" height="12" uuid="97fd8979-7b7d-47a0-97a2-cbf52875bdce"/>
-				<textElement>
-					<font fontName="Tahoma" size="9"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[:]]></text>
-			</staticText>
-			<textField>
-				<reportElement x="419" y="188" width="31" height="24" uuid="f30fbf12-35f4-4b44-acb1-11c5d4a994ca"/>
-				<textElement>
-					<font fontName="Tahoma" size="12" isBold="false"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{suhu}]]></textFieldExpression>
-			</textField>
-			<staticText>
-				<reportElement x="447" y="188" width="14" height="22" uuid="1da1a00a-1c04-4586-ae86-bad94d3560f7"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[C]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="369" y="188" width="41" height="22" uuid="6a8026f7-05b2-41cd-87cc-8babd57f4bb6"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
-					<paragraph lineSpacing="Single"/>
-				</textElement>
-				<text><![CDATA[Suhu]]></text>
-			</staticText>
-			<textField>
-				<reportElement x="276" y="204" width="100" height="19" uuid="ca0afdeb-a76a-45d6-a170-12a90d66b825"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
+					<font fontName="Bookman Old Style" size="12"/>
 				</textElement>
 				<textFieldExpression><![CDATA[$F{butawarna}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="6" y="249" width="506" height="21" uuid="c3f51480-25be-436b-b78f-fe80b497cacf"/>
+				<reportElement x="4" y="429" width="507" height="21" uuid="c3f51480-25be-436b-b78f-fe80b497cacf"/>
 				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="14" isBold="true"/>
+					<font fontName="Bookman Old Style" size="14" isBold="true"/>
 				</textElement>
 				<textFieldExpression><![CDATA[$F{kesimpulan}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="66" y="316" width="274" height="59" uuid="8df23153-f161-4c1b-b973-a1852c2e489c"/>
-				<textElement>
-					<font fontName="Tahoma" size="12"/>
+				<reportElement x="4" y="470" width="508" height="39" uuid="8df23153-f161-4c1b-b973-a1852c2e489c">
+					<property name="com.jaspersoft.studio.unit.height" value="mm"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Bookman Old Style" size="12" isBold="true"/>
 				</textElement>
 				<textFieldExpression><![CDATA[$F{keperluan}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="319" y="455" width="192" height="19" uuid="816320f6-7c29-4933-b34e-e68305a2256d"/>
+				<reportElement x="310" y="669" width="205" height="19" uuid="816320f6-7c29-4933-b34e-e68305a2256d"/>
 				<textElement textAlignment="Center">
-					<font fontName="Tahoma" size="12"/>
+					<font fontName="Bookman Old Style" size="12" isBold="true" isUnderline="true"/>
 				</textElement>
 				<textFieldExpression><![CDATA[$F{nm_dokter}]]></textFieldExpression>
 			</textField>
-			<componentElement>
-				<reportElement x="322" y="395" width="188" height="60" isRemoveLineWhenBlank="true" uuid="810f531b-643d-4c63-ba07-cd0e026855db">
-					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement x="2" y="85" width="510" height="16" uuid="5873ddca-517e-447c-b085-41244b0c2eac">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				</reportElement>
-				<jr:QRCode xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" errorCorrectionLevel="H">
-					<jr:codeExpression><![CDATA[$P{finger}]]></jr:codeExpression>
-				</jr:QRCode>
-			</componentElement>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Nomor : "+$F{no_surat}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="60" width="512" height="1" uuid="62a7916b-2e0b-49d0-ae79-3900b3f012cc"/>
+				<graphicElement>
+					<pen lineWidth="2.0" lineStyle="Double"/>
+				</graphicElement>
+			</line>
+			<staticText>
+				<reportElement x="2" y="-3" width="510" height="14" uuid="d0497e22-7bcb-405e-9de2-5eda788d8c9d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="8" isBold="false" isUnderline="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[YAYASAN MUTIARA AYSA MEDIKA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="4" width="510" height="20" uuid="ff7f09b3-f7f1-4784-ba07-0f73d4e21115">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="14" isBold="false" isUnderline="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[KLINIK MUTIARA MEDIKA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="29" width="510" height="29" uuid="6380d5c3-93bf-4867-90fd-51565867a253">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="8" isBold="false" isUnderline="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[Jl. Maulana Hasanudin Kp. Ojar RT. 002 RW. 001 Ds. Cilangkap Kec. Kalanganyar 
+Kab. Lebak - Banten 42312 HP/WA : 087771555942
+Email : mutiaramedika82@yahoo.com]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="19" width="510" height="14" uuid="92936b8b-d85f-41e9-80df-3668acf46fb5"/>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="8" isBold="false" isUnderline="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[SIO : 503/02-KLINIK/DPMPTSP/2017]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="6" y="274" width="174" height="15" uuid="fcec11d1-4621-442d-bece-90f008779584"/>
+				<textElement textAlignment="Left">
+					<font fontName="Bookman Old Style" size="12" isBold="true" isUnderline="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[Hasil Pemeriksaan Fisik : ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="290" width="100" height="103" uuid="f719fda0-b039-48c9-87ac-8bf06d6dbb40"/>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[Berat Badan	    :
+Tinggi Badan	    :
+Suhu		    :
+Tekanan Darah :
+Buta Warna	    :]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="131" y="290" width="108" height="20" uuid="3dc47e5a-49aa-4f1c-9ab0-7adbce1b4abe">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{berat}+" kg"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="131" y="310" width="108" height="20" uuid="5fa916da-e56e-424d-ba95-31c8d6e7019b">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{tinggi}+" cm"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="131" y="330" width="112" height="20" uuid="64740eee-b21a-4be3-897f-ba86d2d3a276">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{suhu}+" C"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="4" y="451" width="386" height="30" uuid="763b17a6-39dd-4ae8-9933-cb2bab74e8b2"/>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Surat keterangan sehat ini dipergunakan untuk keperluan : "]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="131" y="169" width="373" height="102" uuid="b74575e0-5aa7-4974-8f36-2c068a3f3ca1"/>
+				<textElement>
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="1_1_2" lineSpacingSize="1.0"/>
+				</textElement>
+				<textFieldExpression><![CDATA[($F{nm_pasien} != null ? $F{nm_pasien} : "") + "\n" +
+($F{umur} != null ? $F{umur} : "") + "\n" +
+("L".equals($F{jk}) ? "Laki-Laki" : ("P".equals($F{jk}) ? "Perempuan" : "")) + "\n" +
+($F{alamat} != null ? $F{alamat} : "")]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="310" y="588" width="205" height="23" uuid="388f7854-bd0f-4b01-abd8-cef8432a3de1">
+					<property name="com.jaspersoft.studio.unit.height" value="mm"/>
+					<property name="com.jaspersoft.studio.unit.width" value="mm"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="12" isBold="false"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[Dokter Pemeriksa,]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="310" y="684" width="205" height="19" uuid="183697b5-70a6-492b-b32a-2aa97178d71c"/>
+				<textElement textAlignment="Center">
+					<font fontName="Bookman Old Style" size="11" isBold="false" isUnderline="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{no_ijn_praktek} != null && $F{no_ijn_praktek}.trim().length() > 3 ? "SIP. " + $F{no_ijn_praktek}.trim() : " "]]></textFieldExpression>
+			</textField>
 		</band>
 	</detail>
 	<summary>

@@ -3289,10 +3289,10 @@ public final class DlgReg extends javax.swing.JDialog {
         MnSuratSurat.add(MnCetakSuratSehat1);
 
         MnCetakSuratSehat2.setBackground(new java.awt.Color(255, 255, 254));
-        MnCetakSuratSehat2.setFont(new java.awt.Font("Tahoma", 0, 11)); // NOI18N
+        MnCetakSuratSehat2.setFont(new java.awt.Font("Tahoma", 1, 11)); // NOI18N
         MnCetakSuratSehat2.setForeground(new java.awt.Color(50, 50, 50));
         MnCetakSuratSehat2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/picture/category.png"))); // NOI18N
-        MnCetakSuratSehat2.setText("Surat Keterangan Sehat 3");
+        MnCetakSuratSehat2.setText("Surat Keterangan Sehat KMM");
         MnCetakSuratSehat2.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         MnCetakSuratSehat2.setHorizontalTextPosition(javax.swing.SwingConstants.RIGHT);
         MnCetakSuratSehat2.setName("MnCetakSuratSehat2"); // NOI18N
@@ -6742,7 +6742,7 @@ public final class DlgReg extends javax.swing.JDialog {
         jLabel12.setBounds(900, 130, 40, 23);
 
         loket_antrian.setFont(new java.awt.Font("Liberation Sans", 1, 13)); // NOI18N
-        loket_antrian.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "LOKET 1", "LOKET 2", "KAJIAN" }));
+        loket_antrian.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "LOKET 1", "LOKET 2", "LOKET 3", "LOKET 4", "KAJIAN" }));
         loket_antrian.setName("loket_antrian"); // NOI18N
         FormInput.add(loket_antrian);
         loket_antrian.setBounds(942, 130, 105, 20);
